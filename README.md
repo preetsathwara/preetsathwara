@@ -1,5 +1,4 @@
-# Hey There!:
-💫 I am a: <br><br>🎓 Computer Science Engineering student with a strong passion for Artificial Intelligence and Software Development.<br>💡 I enjoy transforming innovative ideas into practical applications, from AI-powered tools to modern web and mobile applications.<br><br>🧠 Currently exploring:<br><br>Artificial Intelligence & Machine Learning<br>Generative AI & LLMs<br>Computer Vision<br>Full-Stack Development<br>Android Development<br>Cloud & DevOps<br><br>🚀 I believe in writing clean, scalable, and efficient code while continuously learning new technologies.
+🎓 Computer Science Engineering student with a strong passion for Artificial Intelligence and Software Development.<br>💡 I enjoy transforming innovative ideas into practical applications, from AI-powered tools to modern web and mobile applications.<br><br>🚀 I believe in writing clean, scalable, and efficient code while continuously learning new technologies.
 
 
 ## 🌐 Socials:
